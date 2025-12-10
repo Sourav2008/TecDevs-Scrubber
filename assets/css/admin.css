@@ -1,0 +1,256 @@
+/**
+ * TecDevs Scrubber - Admin Styles
+ */
+
+.tdcp-admin-wrap {
+    max-width: 1200px;
+}
+
+.tdcp-admin-wrap .nav-tab-wrapper {
+    margin-bottom: 20px;
+}
+
+.tdcp-tab-content {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+/* Scan Section */
+.tdcp-scan-section {
+    margin-bottom: 30px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #ddd;
+}
+
+.tdcp-scan-section h2 {
+    margin-top: 0;
+}
+
+#tdcp-run-scan {
+    font-size: 16px;
+    height: auto;
+    padding: 12px 24px;
+}
+
+#tdcp-run-scan .dashicons {
+    font-size: 20px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+#tdcp-run-scan:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Progress Bar */
+#tdcp-scan-progress {
+    margin-top: 20px;
+}
+
+.tdcp-progress-bar {
+    width: 100%;
+    height: 30px;
+    background: #f0f0f1;
+    border-radius: 4px;
+    overflow: hidden;
+    position: relative;
+}
+
+.tdcp-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #2271b1, #135e96);
+    width: 0%;
+    transition: width 0.3s ease;
+    position: relative;
+}
+
+.tdcp-progress-fill::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,0.3),
+        transparent
+    );
+    animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+.tdcp-progress-text {
+    margin-top: 10px;
+    font-weight: 600;
+    color: #2271b1;
+}
+
+/* Results Section */
+#tdcp-results-section {
+    margin-top: 30px;
+}
+
+#tdcp-results-section h2 {
+    margin-top: 0;
+}
+
+/* Table Styles */
+.tdcp-admin-wrap .wp-list-table {
+    margin-top: 15px;
+}
+
+.tdcp-admin-wrap .wp-list-table th.column-thumbnail,
+.tdcp-admin-wrap .wp-list-table td.column-thumbnail {
+    width: 80px;
+    text-align: center;
+}
+
+.tdcp-admin-wrap .wp-list-table th.column-size,
+.tdcp-admin-wrap .wp-list-table td.column-size {
+    width: 100px;
+}
+
+.tdcp-admin-wrap .wp-list-table th.column-date,
+.tdcp-admin-wrap .wp-list-table td.column-date {
+    width: 150px;
+}
+
+.tdcp-admin-wrap .wp-list-table th.column-actions,
+.tdcp-admin-wrap .wp-list-table td.column-actions {
+    width: 250px;
+}
+
+.tdcp-admin-wrap .wp-list-table .column-thumbnail img {
+    max-width: 60px;
+    height: auto;
+    border-radius: 4px;
+}
+
+.tdcp-admin-wrap .wp-list-table .column-title strong {
+    font-size: 14px;
+}
+
+.tdcp-admin-wrap .wp-list-table .column-title small {
+    color: #646970;
+}
+
+/* Action Buttons */
+.tdcp-restore-btn {
+    margin-right: 5px;
+}
+
+.tdcp-pro-btn {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.tdcp-pro-btn .dashicons {
+    font-size: 16px;
+    vertical-align: middle;
+    margin-right: 4px;
+}
+
+#tdcp-quarantine-selected {
+    margin-left: 10px;
+}
+
+/* Pro Features Section */
+.tdcp-pro-features {
+    margin-top: 40px;
+    padding: 20px;
+    background: #f9f9f9;
+    border-left: 4px solid #2271b1;
+}
+
+.tdcp-pro-features h3 {
+    margin-top: 0;
+    color: #2271b1;
+}
+
+.tdcp-pro-features ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.tdcp-pro-features li {
+    padding: 10px 0;
+    font-size: 15px;
+}
+
+.tdcp-pro-features li .dashicons {
+    color: #2271b1;
+    margin-right: 8px;
+}
+
+.tdcp-pro-features .button-primary {
+    background: #2271b1;
+    border-color: #2271b1;
+    font-size: 16px;
+    padding: 10px 30px;
+    height: auto;
+}
+
+/* Notices */
+.tdcp-notice {
+    padding: 12px 15px;
+    margin: 15px 0;
+    border-left: 4px solid;
+    background: #fff;
+}
+
+.tdcp-notice.notice-success {
+    border-left-color: #00a32a;
+}
+
+.tdcp-notice.notice-error {
+    border-left-color: #d63638;
+}
+
+.tdcp-notice.notice-warning {
+    border-left-color: #dba617;
+}
+
+/* Responsive */
+@media screen and (max-width: 782px) {
+    .tdcp-admin-wrap .wp-list-table th.column-actions,
+    .tdcp-admin-wrap .wp-list-table td.column-actions {
+        width: auto;
+    }
+    
+    .tdcp-pro-btn span {
+        display: none;
+    }
+}
+
+/* Loading Spinner */
+.tdcp-spinner {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255,255,255,0.3);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
